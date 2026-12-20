@@ -1,0 +1,10 @@
+[
+  {
+    "Id": 1,
+    "Name": "Shivraj",
+    "Age": 21,
+    "Course": "B.Pharm",
+    "Marks": 94,
+    "Grade": "A"
+  }
+]
